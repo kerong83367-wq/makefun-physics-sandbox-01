@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Workshop — a physics sandbox</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">🧱</span>
+      <div>
+        <h1>Gravity Workshop</h1>
+        <p>Build it. Break it. Launch it.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <span id="stat-score">Score: 0</span>
+      <span id="stat-parts">Parts: 0</span>
+      <span id="stat-stars">★ 0/3</span>
+      <span id="stat-breaks">Snaps: 0</span>
+    </div>
+    <div class="actions">
+      <button id="btn-pause">⏸ Pause</button>
+      <button id="btn-gravity">Gravity: ON</button>
+      <button id="btn-sound">Sound: ON</button>
+      <button id="btn-clear">Clear</button>
+      <button id="btn-help">Help</button>
+    </div>
+  </header>
+
+  <div id="middle">
+    <aside id="sidebar">
+      <h2>Build toolbar</h2>
+      <div id="toolbar"></div>
+      <p id="tool-hint">Move — Drag parts around</p>
+      <h2>One-click builds</h2>
+      <div id="presets"></div>
+      <h2>Challenges</h2>
+      <div id="challenge-list"></div>
+      <div class="keys">
+        <p><b>Keys:</b> 1–8 tools · V move · P pause · G gravity · C clear · H help</p>
+      </div>
+    </aside>
+
+    <main id="stage">
+      <canvas id="game-canvas" width="1280" height="720"></canvas>
+      <div id="title-screen">
+        <div class="title-card">
+          <h1>🧱 Gravity Workshop</h1>
+          <p class="tagline">A physics sandbox. No levels to beat — just wood, steel, springs and gravity.</p>
+          <ul>
+            <li><b>Build</b> towers, bridges and wild machines from balls, blocks, planks, springs, ropes, wheels and rockets.</li>
+            <li><b>Break</b> them: overloaded beams glow, strain, snap — and the whole thing comes down.</li>
+            <li><b>Win stars:</b> raise a tower past the gold line, roll a ball across the gap, shoot the ring.</li>
+            <li><b>Fly:</b> strap a rocket to anything. Rockets lift. Gravity disagrees.</li>
+          </ul>
+          <p class="controls">Mouse to place &amp; drag · Keys 1–8 pick a tool · P pause · G gravity on/off · C clear</p>
+          <button id="btn-start">▶ Start building</button>
+          <p class="fine">100% offline — no network, no accounts, no ads. Your builds live in this tab.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer id="foot">
+    <span>Gravity Workshop — an original physics sandbox. Verlet physics, hand-drawn art, synthesized sounds.</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
